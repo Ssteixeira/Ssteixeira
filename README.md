@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:4F46E5,100:06B6D4&height=210&section=header&text=Sabrinna%20Teixeira&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Development%20%7C%20Data%20%7C%20Artificial%20Intelligence&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=306&color=0:FF638A,50:8B5CF6,100:06B6D4&gradient&text=Sabrinna%20Souza&textBg=false&desc=Software%20Development%20|%20Data%20|%20Artificial%20Intelligence%20&descSize=-50&animation=fadeIn&fontColor=ffffff&fontSize=0&strokeWidth=0&descAlignY=65&descAlign=50g" width="100%"/>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=60&text=Software%20Developer&fontSize=32&fontColor=6C63FF&fontAlignY=50" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=60&text=Software%20Developer&fontSize=32&fontColor=ff638a&fontAlignY=50" />
 
 <p align="center">
   <strong>
-    <font color="#06B6D4">Software Engineering Graduate</font>
+    <font color="#d40655">Software Engineering Graduate</font>
     •
     <font color="#8B5CF6">Big Data & Analytical Intelligence</font>
   </strong>
@@ -183,6 +183,6 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4F46E5,100:111827&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF638A,50:8B5CF6,100:06B6D4&height=100&section=footer" width="100%"/>
 
 </div>
